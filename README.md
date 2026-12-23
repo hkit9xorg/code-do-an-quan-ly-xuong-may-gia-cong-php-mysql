@@ -2,7 +2,7 @@
 
 Đồ án CNTT quản lý xưởng may gia công PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu, lương sản phẩm, giao hàng, thanh toán, kèm báo cáo Word và slide.
 
-> Repo giới thiệu đề tài W00005. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
+> Repo giới thiệu đề tài W005. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
 
 ## Đề tài giải quyết gì?
 
@@ -33,6 +33,6 @@ Báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 5 ảnh giao diện và d�
 
 ## Xem demo và chi tiết
 
-[W00005 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w00005-quan-ly-xuong-may-gia-cong/)
+[W005 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w005-quan-ly-xuong-may-gia-cong/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý xưởng may gia công php mysql.
