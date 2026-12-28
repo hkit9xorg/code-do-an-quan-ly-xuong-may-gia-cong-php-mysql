@@ -36,3 +36,7 @@ Báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 5 ảnh giao diện và d�
 [W005 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w005-quan-ly-xuong-may-gia-cong/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý xưởng may gia công php mysql.
+
+## Code mẫu minh họa
+
+Thư mục [`examples/`](examples/) chứa code mẫu PHP (Laravel, MySQL) minh họa cấu trúc một đồ án quản lý: model/entity, controller, service/repository, route và đăng nhập ở mức khung. Đây là code mẫu để tham khảo cách tổ chức thư mục và đặt tên, không phải source đầy đủ của sản phẩm. Bản đầy đủ kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt xem ở bảng sản phẩm phía trên hoặc tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/).
